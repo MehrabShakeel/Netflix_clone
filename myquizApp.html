@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="myquizApp.css">
+    <script src="myquizApp.js" defer></script>
+</head>
+<body>
+    <!-- START SCREEN -->
+    <div id="start-screen">
+        <h1>Welcome to the Quiz</h1>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ BOX -->
+    <div id="quiz-box" class="hidden">
+        <div class="quiz-header">
+            <div id="question-number">Question 1/5</div>
+            <div id="timer">Time: 15</div>
+        </div>
+
+        <div id="question-text">Question text will appear here</div>
+
+        <div id="options-box">
+            <!-- Options will be injected here -->
+        </div>
+
+        <button id="next-btn" class="hidden">Next</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="hidden">
+        <h2>Your Score:</h2>
+        <div id="final-score"></div>
+        <button id="restart-btn">Try Again</button>
+    </div>
+</body>
+</html>
